@@ -19,7 +19,7 @@
       let textBefore = document.createElement("p");
       let textAfter = document.createElement("p");
       textBefore.textContent = "This page was created while learning DOM Manipulation";
-      textAfter.textContent = "Thanks for spending time on this boring page!";
+      textAfter.textContent = "Thanks for spending time on this boring page!"; // For literal text
       let welcomeLine = document.getElementById("welcomeLine");
       let mainDivElement = document.getElementById("mainDivSection");
       let newTextNode = document.createTextNode("Let's ruin the page!");
@@ -33,7 +33,7 @@
       }
 
       const changeGreeting = function () {
-        welcomeLine.innerHTML = "Hello Wonderful! Welcome to this extremely useful page!";
+        welcomeLine.innerHTML = "Hello Wonderful! Welcome to this extremely useful page!"; // Parses the string as HTML.
       };
 
       const resetEverything = () => {
