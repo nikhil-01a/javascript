@@ -1,9 +1,10 @@
 /*
 
-We have these 3 variables:
+We have these 4 variables:
 1. Const: Block scope, cannot be reassigned, doesn't support redeclaration
 2. Let: Block scope, can be reassigned, doesn't support redeclaration
-3. Var: Function or Global scoper, can be reassigned, supports redeclaration
+3. Var: Function scope, can be reassigned, supports redeclaration
+4. Implicit Global (Non strict mode) (Variable w/o const, let or var): Global scope, can be reassigned, supports redeclaration
 
 */
 
@@ -58,3 +59,12 @@ function test() {
 
 test();
 // console.log(p); p is not defined (Functional scope)
+
+//////////////////////////////////////////////////// Implicit Global /////////////////////////////////////////////////
+
+function iGlobal() {
+  iGlobalVal = 23;
+}
+
+iGlobal();
+console.log(iGlobalVal);
