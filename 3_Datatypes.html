@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -49,6 +49,7 @@
       };
       console.log(symbolTestObject[globalStatus]);
       console.log(symbolTestObject.name);
+      console.log(symbolTestObject);
       // Iteration time the symbol key is hidden
 
       // Reference Types:
@@ -81,7 +82,12 @@
       if (firstArray === secondArray) {
         console.log("Both arrays are equal: ", firstArray, secondArray);
       } else {
-        console.log("Both arrays are not equal, we comparing references: ", firstArray, "AND", secondArray);
+        console.log(
+          "Both arrays are not equal, we comparing references: ",
+          firstArray,
+          "AND",
+          secondArray,
+        );
       }
 
       // Date Object:
